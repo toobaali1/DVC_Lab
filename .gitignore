@@ -1,0 +1,7 @@
+# Node/web junk (just in case)
+node_modules/
+dist/
+*.log
+
+!.dvc/*
+!.dvcignore

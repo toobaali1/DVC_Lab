@@ -1,0 +1,5 @@
+outs:
+- md5: 7f6af832e70d772e833059d1b61ca113
+  size: 180
+  hash: md5
+  path: coffee_sales.csv

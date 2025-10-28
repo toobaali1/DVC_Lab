@@ -1,0 +1,54 @@
+[
+  {
+    "month": "Jan 2020",
+    "units": 120
+  },
+  {
+    "month": "Feb 2020",
+    "units": 150
+  },
+  {
+    "month": "Mar 2020",
+    "units": 90
+  },
+  {
+    "month": "Apr 2020",
+    "units": 160
+  },
+  {
+    "month": "May 2020",
+    "units": 130
+  },
+  {
+    "month": "Jun 2020",
+    "units": 170
+  },
+  {
+    "month": "Jul 2020",
+    "units": 180
+  },
+  {
+    "month": "Aug 2020",
+    "units": 140
+  },
+  {
+    "month": "Sep 2020",
+    "units": 155
+  },
+  {
+    "month": "Oct 2020",
+    "units": 165
+  },
+  {
+    "month": "Nov 2020",
+    "units": 175
+  },
+  {
+    "month": "Dec 2020",
+    "units": 190
+  },
+  {
+    "month": "Jan 2021",
+    "units": 200
+  }
+]

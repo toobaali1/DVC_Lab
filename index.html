@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Product Sales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Coffee Sales Dashboard</h1>
+    <p>Small dataset tracked with DVC</p>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Sales by Month</h2>
+        <canvas id="salesChart"></canvas>
+      </div>
+      <div class="card">
+        <h2>Data Preview</h2>
+        <table id="dataTable">
+          <thead><tr><th>Month</th><th>Units</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>DVC Lab</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
